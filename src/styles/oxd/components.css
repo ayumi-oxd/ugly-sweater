@@ -1,0 +1,20 @@
+/*
+ * OXD components — import this one file to get all of them.
+ * Each component lives in its own file inside @layer components, so it works:
+ *   - with Tailwind v4  (@import after the theme; Tailwind utilities can still override)
+ *   - without Tailwind  (load build/css/variables.css first)
+ */
+@import "./components/base.css";
+@import "./components/layout.css";
+@import "./components/button.css";
+@import "./components/link.css";
+@import "./components/eyebrow.css";
+@import "./components/card.css";
+@import "./components/stat.css";
+@import "./components/shape.css";
+@import "./components/contact-card.css";
+@import "./components/form.css";
+@import "./components/hero.css";
+@import "./components/header.css";
+@import "./components/footer.css";
+@import "./components/motion.css";

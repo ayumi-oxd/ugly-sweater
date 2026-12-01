@@ -1,0 +1,13 @@
+@layer components {
+  /* ---------- Stat callout ----------
+     <p class="stat"><strong class="stat-label">100x load, zero failures</strong>
+        handled 100x traffic spikes with no service failures.</p> */
+  .stat-label {
+    font-weight: 700;
+  }
+  .stat-label::after {
+    margin-inline: 0.5rem;
+    vertical-align: middle;
+    transform: translateY(-0.0625rem);
+  }
+}

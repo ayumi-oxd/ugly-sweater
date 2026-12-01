@@ -1,0 +1,12 @@
+@layer components {
+  /* ---------- Eyebrow / category label ----------
+     <p class="eyebrow">Human-Centred Design</p> */
+  .eyebrow {
+    font-family: var(--font-sans);
+    font-size: 0.875rem;
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+}

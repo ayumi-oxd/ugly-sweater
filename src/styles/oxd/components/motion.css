@@ -1,0 +1,8 @@
+@layer components {
+  /* Respect the user's "reduce motion" setting for every component */
+  @media (prefers-reduced-motion: reduce) {
+    .btn, .btn-arrow::after, .link, .link-arrow::after, .card-image, .shape {
+      transition: none;
+    }
+  }
+}

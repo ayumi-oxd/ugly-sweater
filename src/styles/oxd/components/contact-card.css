@@ -1,0 +1,37 @@
+@layer components {
+  /* ---------- Contact card ----------
+     <div class="contact-card">
+       <img class="contact-card-photo" src="photo.png" alt="Alex Example, Job title">
+       <div>
+         <p class="contact-card-name">Alex Example</p>
+         <p class="contact-card-role">Job title</p>
+         <a class="contact-card-email link link-hover" href="mailto:alex@example.com">alex@example.com</a>
+       </div>
+     </div>
+     Mobile: photo left, text right. From 768px: stacked and centred. */
+  .contact-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 1.25rem;
+    max-width: 20.625rem;
+  }
+  @media (width >= 48rem) {
+    .contact-card {
+      grid-template-columns: 1fr;
+      max-width: 14.375rem;
+      text-align: center;
+    }
+  }
+  .contact-card-photo {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 9999px;
+    background-color: var(--color-imagination-lighter);
+  }
+  .contact-card-name { margin: 0; font-weight: 700; }
+  .contact-card-role { margin: 0; }
+  .contact-card-email { font-weight: 700; }
+}

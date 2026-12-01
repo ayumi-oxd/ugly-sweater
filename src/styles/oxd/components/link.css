@@ -1,0 +1,34 @@
+@layer components {
+  /* ---------- Animated underline link ----------
+     <a class="link" href="#">Proven when failure isn't an option</a>
+     <a class="link link-arrow" href="#">View all case studies</a> */
+  .link {
+    --link-line-min: 2px;
+    --link-line-max: 4px;
+    color: inherit;
+    text-decoration: none;
+    cursor: pointer;
+    background-image: linear-gradient(currentColor, currentColor);
+    background-repeat: no-repeat;
+    background-position: 0 100%;
+    background-size: 100% var(--link-line-min);
+    padding-bottom: var(--link-line-min);
+    transition: background-size 0.15s linear;
+  }
+  .link:hover,
+  .link.active {
+    background-size: 100% var(--link-line-max);
+  }
+  .link:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+  }
+  .link-arrow::after {
+    margin-left: 0.5rem;
+    vertical-align: middle;
+  }
+  /* Underline appears only on hover */
+  .link-hover {
+    background-size: 100% 0;
+  }
+}

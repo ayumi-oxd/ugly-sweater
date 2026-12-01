@@ -1,0 +1,15 @@
+[functions.generate-ai]
+verify_jwt = false
+entrypoint = "./functions/generate-ai/index.ts"
+
+[functions.save-sweater]
+verify_jwt = false
+entrypoint = "./functions/save-sweater/index.ts"
+
+[functions.report-sweater]
+verify_jwt = false
+entrypoint = "./functions/report-sweater/index.ts"
+
+[functions.gallery]
+verify_jwt = false
+entrypoint = "./functions/gallery/index.ts"

@@ -1,0 +1,35 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+@theme {
+  --color-water-dark: #204371;
+  --color-water-base: #1577aa;
+  --color-water-light: #57aed3;
+  --color-water-lighter: #bedde3;
+  --color-wilderness-dark: #066650;
+  --color-wilderness-base: #369244;
+  --color-wilderness-light: #8fd16a;
+  --color-wilderness-lighter: #d7efca;
+  --color-imagination-dark: #4c2d63;
+  --color-imagination-base: #6a5793;
+  --color-imagination-light: #9491c6;
+  --color-imagination-lighter: #d9d6ea;
+  --color-empathy-dark: #912c4c;
+  --color-empathy-base: #dc4d48;
+  --color-empathy-light: #f5846c;
+  --color-empathy-lighter: #fcd3c1;
+  --color-spark-dark: #be553f;
+  --color-spark-base: #e07e2e;
+  --color-spark-light: #f2c130;
+  --color-spark-lighter: #f6eca5;
+  --color-space-dark: #000000;
+  --color-space-base: #6b6c6d;
+  --color-space-light: #aaacad;
+  --color-space-lighter: #d9dbde;
+  --color-space-lightest: #ebedf0;
+  --font-sans: 'Source Sans 3 Variable', 'Source Sans 3', 'Helvetica Neue', Arial, sans-serif;
+  --font-serif: 'Source Serif 4 Variable', 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --font-weight-regular: 400;
+  --font-weight-bold: 700;
+}

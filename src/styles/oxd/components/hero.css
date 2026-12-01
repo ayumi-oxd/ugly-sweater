@@ -1,0 +1,29 @@
+@layer components {
+  /* ---------- Hero ----------
+     <section class="hero">
+       <h1 class="hero-title">We design and build accessible, reliable, and impactful government services</h1>
+       <div class="hero-media"><img class="shape shape-circle" src="..." alt="..."></div>
+     </section> */
+  .hero {
+    display: grid;
+    gap: 2.5rem;
+    align-items: center;
+    padding-block: clamp(4.875rem, 8.89vw, 9rem);
+  }
+  @media (width >= 48rem) {
+    .hero { grid-template-columns: 3fr 2fr; }
+  }
+  .hero-title {
+    margin: 0;
+    font-family: var(--font-serif);
+    font-size: clamp(2.625rem, 5vw, 5.5rem);
+    font-weight: 400;
+    line-height: 1.12;
+    text-wrap: balance;
+  }
+  .hero-media {
+    width: 100%;
+    max-width: 28rem;
+    justify-self: center;
+  }
+}

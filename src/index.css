@@ -1,0 +1,80 @@
+@import "tailwindcss";
+@import "./styles/oxd/theme.css";
+@import "./styles/oxd/components.css";
+
+/* Fonts are loaded from main.tsx (see src/styles/oxd/README.md). */
+
+@layer base {
+  html {
+    background-color: #fff;
+    color: var(--color-space-dark);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  body { margin: 0; }
+  button:not(:disabled) { cursor: pointer; }
+}
+
+/* App-specific pieces built only from OXD tokens, following the design lib's
+   conventions (2px black outlines, pill shapes, no shadows). */
+@layer components {
+  /* Toggle chip for the editor (pill, black outline; filled when selected) */
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.25rem 0.875rem;
+    border: 2px solid var(--color-space-dark);
+    border-radius: 9999px;
+    background-color: #fff;
+    color: var(--color-space-dark);
+    font-size: 0.875rem;
+    font-weight: 700;
+    line-height: 1.4;
+    transition: background-color 0.15s linear, color 0.15s linear;
+  }
+  .chip:hover { background-color: var(--color-space-lightest); }
+  .chip[aria-pressed="true"] {
+    background-color: var(--color-space-dark);
+    color: #fff;
+  }
+  .chip:focus-visible {
+    outline: 2px solid var(--color-space-dark);
+    outline-offset: 2px;
+  }
+
+  /* Multi-line variant of .input */
+  .textarea {
+    border-radius: 1.5rem;
+    resize: none;
+  }
+
+  /* Inline status messages */
+  .alert {
+    padding: 0.75rem 1rem;
+    border-left: 4px solid var(--color-space-dark);
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+  .alert-error { background-color: var(--color-empathy-lighter); border-color: var(--color-empathy-dark); }
+  .alert-info  { background-color: var(--color-wilderness-lighter); border-color: var(--color-wilderness-dark); }
+
+  /* Disabled state for OXD buttons */
+  .btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+    pointer-events: none;
+  }
+
+  /* Dialog panel (square, black outline like .nav-dropdown-menu) */
+  .dialog-panel {
+    width: 100%;
+    max-width: 32rem;
+    padding: 2rem;
+    background-color: #fff;
+    border: 2px solid var(--color-space-dark);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chip { transition: none; }
+}
