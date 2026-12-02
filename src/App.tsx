@@ -144,7 +144,7 @@ export default function App() {
 
             {/* Controls */}
             <div className="col-span-full md:col-span-5">
-              <div className="flex flex-col gap-4">
+              <div className="flex flex-col">
                 <div>
                   <label className="field-label" htmlFor="prompt">Describe your sweater</label>
                   <textarea
@@ -168,6 +168,10 @@ export default function App() {
                     {busy && <Loader2 size={18} className="animate-spin" aria-hidden="true" />}
                     {busy ? "Designing…" : "Generate with AI"}
                   </button>
+                  <p className="mt-2 text-sm text-space-base">
+                    AI doesn’t draw your idea from scratch. It picks the closest matches from the
+                    motifs, patterns, borders and colours below, and writes the slogan to fit.
+                  </p>
                 </div>
 
                 <div aria-live="polite" className="flex flex-col gap-2">

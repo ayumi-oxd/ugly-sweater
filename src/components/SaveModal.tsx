@@ -81,9 +81,10 @@ export function SaveModal({ spec, onClose, onSaved }: Props) {
         {error && <p className="alert alert-error" role="alert">{error}</p>}
 
         <div>
-          <label className="field-label" htmlFor="save-name">Your name</label>
+          <label className="field-label" htmlFor="save-name">Your name<span className="text-empathy-dark" aria-hidden="true"> *</span></label>
           <input
             id="save-name"
+            aria-required="true"
             className="input"
             type="text"
             value={name}
@@ -97,9 +98,10 @@ export function SaveModal({ spec, onClose, onSaved }: Props) {
         </div>
 
         <div>
-          <label className="field-label" htmlFor="save-comment">Comment</label>
+          <label className="field-label" htmlFor="save-comment">Comment<span className="text-empathy-dark" aria-hidden="true"> *</span></label>
           <textarea
             id="save-comment"
+            aria-required="true"
             className="input textarea"
             value={comment}
             maxLength={MAX_COMMENT_LEN}
